@@ -1,0 +1,21 @@
+.blog-footer {
+    background: #0073aa;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.blog-footer .footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.blog-footer .footer-nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.blog-footer .footer-nav a:hover {
+    text-decoration: underline;
+}
